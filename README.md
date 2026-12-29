@@ -2,6 +2,8 @@
 
 Swiss federal voting booklets (1977–2026) imported into the LiRI Corpus Platform (LCP). The booklets are in German, French, Italian and, for some years, Romansh. The translations are aligned by paragraph.
 
+This resource was produced as part of LaDaD (Language Data Across Disciplines), a one-year project (January–December 2026) co-funded through the swissuniversities Open Science II programme. LaDaD, coordinated by CLARIN-CH, aims to strengthen Open Research Data practices in Switzerland for everyone working with language data. It combines community building with training: it surveys current practices, identifies skill gaps, and develops open, reusable training materials covering the whole data life cycle. You can read more about the project at https://clarin-ch.ch/about/projects/ladad/.
+
 ```
 pip install -r requirements.txt
 ```
